@@ -13,3 +13,4 @@ Converts the comma-delimited list to Strings and prints to standard output.  Thi
 Same as above, but appends a newline character after printing
 
 [JobManager](https://github.com/mjfalkenstein/GameProject/wiki/JobManager)
+[EventManager](https://github.com/mjfalkenstein/GameProject/wiki/EventManager)
