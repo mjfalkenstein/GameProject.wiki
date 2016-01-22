@@ -1,3 +1,9 @@
-Welcome to the GameProject wiki!
+[Engine Documentation](https://github.com/mjfalkenstein/GameProject/wiki/Engine)
 
-Most of the .md files should be transferred to wiki pages for readability, the .md files should probably just explain the purpose of each directory
+**TODO**
+1. Move game ideas to pages in this wiki instead of md files.
+2. Convert project to use cmake instead of Visual Studio solutions directly
+3. Start working on graphics system so gameplay can actually be tested.
+4. Outline game loop and other major sections of code
+5. Start working on actual gameplay
+
