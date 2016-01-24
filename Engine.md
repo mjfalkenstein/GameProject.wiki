@@ -1,4 +1,4 @@
-This game will use a custom made engine which will support rendering with OpenGL/Vulkan, sound, asynchronous file IO, asynchronous job execution, a global event queue, and more.  The API and links to each of the subsystems are listed below.
+This game will use a custom made engine which will support rendering with OpenGL/Vulkan, directional sound, asynchronous file IO, asynchronous job execution, a global event subscription and dispatching, and more.  The API and links to each of the subsystems are listed below.
 
 `Engine::start()`  
 Initializes all subsystems of the engine, which will be released automatically when the program is terminated.  This function must be called before most parts of the engine can be used.
